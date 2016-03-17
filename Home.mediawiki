@@ -1,0 +1,5 @@
+Welcome to the aosc-os wiki!
+
+
+
+Interestingly, It's also possible to [http://reboot.pro/topic/17655-boot-into-3rd-party-efi-application-via-bcd/?p=161895 trick] ''Windows Boot Manager'' into trying to boot [[EFISTUB]] or other [[EFI]] applications directly by changing the <tt>IMAGE_OPTIONAL_HEADER.Subsystem</tt> entry in the PE files from <tt>0x10</tt> (<tt>IMAGE_SUBSYSTEM_EFI_APPLICATION</tt>) to <tt>0x0A</tt> (<tt>IMAGE_SUBSYSTEM_EFI_APPLICATION</tt>) and updating the checksum. This is, however, generally useless.
