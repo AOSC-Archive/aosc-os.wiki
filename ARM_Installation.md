@@ -12,8 +12,10 @@ on devices that AOSC OS currently supports, and their installation guides.
 Documentation Map
 -----------------
 
-- Tarballs?
-- Variants and System Requirements
+- [Tarballs?](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_Installation#tarballs)
+- [Variants and System Requirements](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_Installation#variants-and-system-requirements)
+  - [Bootable](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_Installation#bootable)
+  - [Non-bootable](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_Installation#non-bootable)
 
 Tarballs?
 ---------
