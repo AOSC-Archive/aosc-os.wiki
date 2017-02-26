@@ -30,8 +30,9 @@ Variants and System Requirements
 
 Currently, the following variants of AOSC OS are available for ARMv7/AArch64
 devices/systems. Additional consideration is needed for whether your device is
-capable for a specific variant, please look at the ARM system requirements page
-for more information:
+capable for a specific variant, please consult the
+[ARM system requirements](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_System_Requirements)
+page for more information:
 
 ### Bootable
 
