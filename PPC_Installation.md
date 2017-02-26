@@ -258,7 +258,7 @@ is by installing the `genfstab` package:
 And generate a `/etc/fstab` file:
 
 ```
-# genfstab -p / >> /etc/fstab
+# genfstab -U -p / >> /etc/fstab
 ```
 
 Bootloader Configuration
