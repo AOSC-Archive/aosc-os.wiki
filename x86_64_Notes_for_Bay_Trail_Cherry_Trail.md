@@ -5,8 +5,9 @@ Notes for Bay Trail/Cherry Trail
 Bay Trail or Cherry Trail devices is to an extent, broken (nor has it never been
 in a satisfactory state).
 
-Installation of AOSC OS on these devices is the same on any other AMD64/x86_64
-systems, except that:
+Installation of AOSC OS on these devices is the
+[same](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation)
+as on any other AMD64/x86_64 systems, except that:
 
 - Some eMMC-based devices uses `/dev/mmcblkNpN` for storage devices.
 - Extra steps needs to be taken for specific devices.
@@ -15,10 +16,10 @@ systems, except that:
 Documentation Map
 -----------------
 
-- Workaround and Quirks
-  - System locks up after starting to boot with GRUB
-  - KMS doesn't work on Dell Venue 8 Pro
-  - Slow Mo-o-o-o-tion
+- [Workaround and Quirks](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_Bay_Trail_Cherry_Trail#workarounds-and-quirks)
+  - [System locks up after starting to boot with GRUB](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_Bay_Trail_Cherry_Trail#system-locks-up-after-starting-to-boot-with-grub)
+  - [KMS doesn't work on Dell Venue 8 Pro](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_Bay_Trail_Cherry_Trail#kms-doesnt-work-on-dell-venue-8-pro)
+  - [Slow Mo-o-o-o-tion](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_Bay_Trail_Cherry_Trail#slow-mo-o-o-o-tion)
 
 Workarounds and Quirks
 ----------------------
