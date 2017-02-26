@@ -2,7 +2,8 @@ PowerPC 32/64 Macintosh Installation
 ====================================
 
 **Note: Due to limited device availability, PowerPC 32-bit (`powerpc`) port of
-AOSC OS is only tested on G3/G4-based, [NewWorld] Apple Macintosh computers;
+AOSC OS is only tested on G3/G4-based,
+[NewWorld](https://en.wikipedia.org/wiki/New_World_ROM) Apple Macintosh computers;
 PowerPC 64-bit (`ppc64`, Big Endian) port of AOSC OS is only tested on G5-based
 Apple Macintosh computers. So yes, these ports are Macintosh-specific as it
 stands now.**
@@ -129,9 +130,11 @@ you should be greeted with a boot menu:
 
 ### Configuring Partitions
 
-PowerPC Macintoshs uses the so-called [Apple Partition Map], which could sound
-very abstract to many x86/x86_64 system users. Special tools are also needed to
-properly partition a hard drive for installation. In a nutshell:
+PowerPC Macintoshs uses the so-called
+[Apple Partition Map](https://en.wikipedia.org/wiki/Apple_Partition_Map),
+which could sound very abstract to many x86/x86_64 system users.
+Special tools are also needed to properly partition a hard drive for
+installation. In a nutshell:
 
 - The first partition is an abstract mapping of the parititon map.
 - The second partition is the "Bootstrap" parition, containing bootloaders.
@@ -160,6 +163,12 @@ Then, in this exact order:
 And the rest is up to you. G3/G4 systems generally comes with a (very) small
 amount of RAM, we recommend that you create a swap parition sized at least
 4GB - to ensure daily usage.
+
+Format the "Bootstrap" partition:
+
+```
+# mkfs.hfs /dev/sda2
+```
 
 Un-tar!
 -------
