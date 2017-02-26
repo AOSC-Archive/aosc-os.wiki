@@ -23,12 +23,12 @@ provided for each variant for ideal experience):
 
 And provided with the following variants:
 
-- Base
-- GNOME
-- MATE
-- XFCE
-- LXDE
-- i3 Window Manager
+- [Base](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_System_Requirements#base)
+- [GNOME](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_System_Requirements#gnome)
+- [MATE](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_System_Requirements#mate)
+- [XFCE](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_System_Requirements#xfce)
+- [LXDE](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_System_Requirements#lxde)
+- [i3 Window Manager](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_System_Requirements#i3-window-manager)
 
 ### Base
 
