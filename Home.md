@@ -17,7 +17,7 @@ types of machine from below for installation guide:
 - AMD64/x86_64 Systems
 - PowerPC 32/64-bit Macintosh
 - ARMv7/ARMv8 Devices
-- MIPS32/64 Loongson
+- MIPS32/64 Loongson (TODO, specifications not finished)
 
 For Your Information
 --------------------
