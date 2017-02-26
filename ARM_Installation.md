@@ -9,6 +9,12 @@ Please refer to our ARM Board Support Package
 [Wiki](https://github.com/AOSC-Dev/aosc-os-arm-bsps/wiki) for more information
 on devices that AOSC OS currently supports, and their installation guides.
 
+Documentation Map
+-----------------
+
+- Tarballs?
+- Variants and System Requirements
+
 Tarballs?
 ---------
 
