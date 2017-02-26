@@ -2,16 +2,17 @@ Notes for Software RAID
 =======================
 
 Installing AOSC OS on software-RAID configuration may take several extra steps
-after installing using the normal installation guide.
+after installing using the
+[regular installation guide](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#choosing-a-tarball).
 
 **All operations in this page are done from within chroot.**
 
 Documentation Map
 -----------------
 
-- Extra Initialization RAM Disk Configuration
-- Extra Kernel Parameters
-- MDADM Configuration
+- [Extra Initialization RAM Disk Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_Software_RAID#extra-initialization-ram-disk-configuration)
+- [Extra Kernel Parameters](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_Software_RAID#extra-kernel-parameters)
+- [MDADM Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_Software_RAID#mdadm-configuration)
 
 Extra Initialization RAM Disk Configuration
 -------------------------------------------
