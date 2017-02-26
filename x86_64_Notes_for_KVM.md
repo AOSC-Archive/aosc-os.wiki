@@ -7,15 +7,15 @@ virtual machine, and un-tar-ing the tarballs from outside of the virtual
 machine.
 
 These two steps below replaces the "Preparing an Installation Environment",
-"Preparing partitions", and "Un-tar!" sections in the regular installation
-guide.
+"Preparing partitions", and "Un-tar!" sections in the
+[regular installation guide](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation).
 
 Documentation Map
 -----------------
 
-- Prepare the VM hard disk image
-- Un-tar!
-- Bootloader!
+- [Prepare the VM hard disk image](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_KVM#prepare-the-vm-hard-disk-image)
+- [Un-tar!](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_KVM#un-tar)
+- [Bootloader!](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_KVM#bootloader)
 
 Prepare the VM hard disk image
 ------------------------------
