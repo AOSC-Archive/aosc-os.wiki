@@ -21,6 +21,15 @@ provided for each variant for ideal experience):
 - ARMv7: Any processor with ARMv7-A+, and NEON FPU support.
 - AArch64: Any AArch64, 64-bit ARMv8 processor.
 
+And provided with the following variants:
+
+- Base
+- GNOME
+- MATE
+- XFCE
+- LXDE
+- i3 Window Manager
+
 ### Base
 
 This variant of AOSC OS is intended for non-graphical and minimal installation,
