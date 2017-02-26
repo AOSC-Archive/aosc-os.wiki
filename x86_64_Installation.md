@@ -104,7 +104,7 @@ GParted, please refer to the
 - If you plan on installing AOSC OS across multiple partitions, please make
   sure you created a `/etc/fstab` file before you reboot to AOSC OS - details
   discussed later.
-- If you plan on using the ESP (EFI System Partition) as your `/boot` parition,
+- If you plan on using the ESP (EFI System Partition) as your `/boot` partition,
   extra actions may be needed when updating the Linux Kernel - details discussed
   later.
 

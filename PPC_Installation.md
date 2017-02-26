@@ -137,10 +137,10 @@ Special tools are also needed to properly partition a hard drive for
 installation. In a nutshell:
 
 - The first partition is an abstract mapping of the parititon map.
-- The second partition is the "Bootstrap" parition, containing bootloaders.
+- The second partition is the "Bootstrap" partition, containing bootloaders.
 - Everything after the first two are free-for-alls.
 
-The first partition won't be able to be mounted as it *is* the parition map
+The first partition won't be able to be mounted as it *is* the partition map
 itself, while the second partition is HFS (*not* HFS+).
 
 The guide below assumes that you do not have *any* operating system installed on
@@ -156,12 +156,12 @@ installing AOSC OS onto `/dev/sda`:
 
 Then, in this exact order:
 
-- Press `i` to initialize the parition map, thus creating the weird first
+- Press `i` to initialize the partition map, thus creating the weird first
   partition.
-- Press `b` to create the "Bootstrap" parition.
+- Press `b` to create the "Bootstrap" partition.
 
 And the rest is up to you. G3/G4 systems generally comes with a (very) small
-amount of RAM, we recommend that you create a swap parition sized at least
+amount of RAM, we recommend that you create a swap partition sized at least
 4GB - to ensure daily usage.
 
 Format the "Bootstrap" partition:
