@@ -31,6 +31,7 @@ Documentation Map
 - Preparing partitions
   - Extra Notes
 - Un-tar!
+- Initial Configuration
   - Update, Your, System!
   - Initialization RAM Disk
   - /etc/fstab Generation
@@ -129,7 +130,8 @@ partition `/dev/sda2`:
 # mount -v /dev/sda2 /mnt
 ```
 
-Additionally, if you have `/dev/sda1` for `/boot`, and `/dev/sda3` for `/home`:
+Additionally, say, if you have `/dev/sda1` for `/boot`, and `/dev/sda3` for
+`/home`:
 
 ```
 # mkdir -v /mnt/{home,boot}
@@ -140,12 +142,14 @@ Additionally, if you have `/dev/sda1` for `/boot`, and `/dev/sda3` for `/home`:
 And now, un-tar the tarball:
 
 ```
+# cd /mnt
 # tar pxf /path/to/tarball/tarball.tar.xz
 ```
 
 For a more "excited" experience, add verbosity:
 
 ```
+# cd /mnt
 # tar pxvf /path/to/tarball/tarball.tar.xz
 ```
 
