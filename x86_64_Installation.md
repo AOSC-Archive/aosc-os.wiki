@@ -39,7 +39,9 @@ the only thing you would have to do here is choosing your favourite one -
 appropriate for your taste and your use case.
 
 Another consideration is whether your device is capable for a specific variant,
-please look at the AMD64/x86_64 system requirements page for more information.
+please consult the
+[AMD64/x86_64 system requirements](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_System_Requirements)
+page for more information.
 
 ### Bootable
 
