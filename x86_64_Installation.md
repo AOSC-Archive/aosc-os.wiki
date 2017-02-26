@@ -1,47 +1,35 @@
 AMD64/x86_64 Installation
 =========================
 
-Installation of AOSC OS on x86_64 devices/environments consists of the folloiwng
-steps, chronologically:
+Installation of AOSC OS on x86_64 systems/environments are generally universal
+for all systems of this architectures. But for some specific device
+configurations and virtualized environments, here below are some extra notes:
 
-- Choose a tarball
-- Prepare an installation environment
-- Prepare partitions
-  - GUID or MBR?
-- Un-tar!
-- Initial configuration
-- Bootloader configuration
-- User configuration
-- Initial Configuration
-
-But for some specific device configurations and virtualized environments, here
-below are some extra notes:
-
-- Notes for KVM
-- Notes for Bay Trail/Cherry Trail
-- Notes for software RAID
+- [Notes for KVM](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_KVM)
+- [Notes for Bay Trail/Cherry Trail](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_Bay_Trail_Cherry_Trail)
+- [Notes for software RAID](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_Software_RAID)
 
 Documentation Map
 -----------------
 
-- Choosing a Tarball
-  - Bootable
-  - Non-bootable
-- Preparing an Installation Environment
-- Preparing partitions
-  - Extra Notes
-- Un-tar!
-- Initial Configuration
-  - Update, Your, System!
-  - Initialization RAM Disk
-  - /etc/fstab Generation
-- Bootloader Configuration
-  - EFI Systems
-  - BIOS Systems
-- User Configuration
-  - Renaming Mr. aosc
-  - Resetting Password
-  - Enabling Root
+- [Choosing a Tarball](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#choosing-a-tarball)
+  - [Bootable](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#bootable)
+  - [Non-bootable](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#non-bootable)
+- [Preparing an Installation Environment](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#preparing-an-installation-environment)
+- [Preparing partitions](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#preparing-partitions)
+  - [Extra Notes](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#extra-notes)
+- [Un-tar!](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#un-tar)
+- [Initial Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#initial-configuration)
+  - [Update, Your, System!](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#update-your-system)
+  - [Initialization RAM Disk](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#initialization-ram-disk)
+  - [/etc/fstab Generation](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#etcfstab-generation)
+- [Bootloader Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#bootloader-configuration)
+  - [EFI Systems](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#efi-systems)
+  - [BIOS Systems](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#bios-systems)
+- [User Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#user-configuration)
+  - [Renaming Mr. aosc](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#renaming-mr-aosc)
+  - [Resetting Password](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#resetting-password)
+  - [Enabling Root](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#enabling-root)
 
 Choosing a Tarball
 ------------------
