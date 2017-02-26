@@ -8,7 +8,7 @@ PowerPC 64-bit (`ppc64`, Big Endian) port of AOSC OS is only tested on G5-based
 Apple Macintosh computers. So yes, these ports are Macintosh-specific as it
 stands now.**
 
-As stated above, this guide is specific to installing AOSC OS on PowwerPC-based
+As stated above, this guide is specific to installing AOSC OS on PowerPC-based
 (old!) Apple Macintosh computers, using the Yaboot bootloader. Installation is
 aided with a copy of Debian or Ubuntu Live CD/DVD. Manual installation of AOSC
 OS on these computers may be quite complex, and each step is crucial for a
@@ -136,7 +136,7 @@ which could sound very abstract to many x86/x86_64 system users.
 Special tools are also needed to properly partition a hard drive for
 installation. In a nutshell:
 
-- The first partition is an abstract mapping of the parititon map.
+- The first partition is an abstract mapping of the partition map.
 - The second partition is the "Bootstrap" partition, containing bootloaders.
 - Everything after the first two are free-for-alls.
 
@@ -145,7 +145,7 @@ itself, while the second partition is HFS (*not* HFS+).
 
 The guide below assumes that you do not have *any* operating system installed on
 your hard drive, and that no data will be kept (because if you do have an OS
-installed already, you won't need to get through all this hassle anyways - just
+installed already, you won't need to get through all this hassle anyway - just
 resize one of the partitions and create another one for AOSC OS). We will
 partition the hard drive using the `mac-fdisk` utility, assuming you are
 installing AOSC OS onto `/dev/sda`:
@@ -239,7 +239,7 @@ the tarball's release:
 
 ### Initialization RAM Disk
 
-Use the following command to create intialization RAM disk for AOSC OS.
+Use the following command to create initialization RAM disk for AOSC OS.
 
 ```
 # sh /var/ab/triggered/dracut

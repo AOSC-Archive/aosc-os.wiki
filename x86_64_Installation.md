@@ -173,7 +173,7 @@ the tarball's release:
 
 ### Initialization RAM Disk
 
-Use the following command to create intialization RAM disk for AOSC OS.
+Use the following command to create initialization RAM disk for AOSC OS.
 
 ```
 # sh /var/ab/triggered/dracut
@@ -213,7 +213,7 @@ to `/efi` (change device name if appropriate):
 # mount /dev/sda1 /efi
 ```
 
-Then, install GRUB to the partiton, and generate a GRUB configuration:
+Then, install GRUB to the partition, and generate a GRUB configuration:
 
 ```
 # grub-install --target=x86_64-efi --bootloader-id=AOSC-GRUB --efi-directory=/efi
@@ -234,7 +234,7 @@ are doing:
 Installation and configuration of GRUB is straight forward on BIOS systems,
 only thing to look out for is where the MBR for your hard drive(s) are. In our
 example, we assume that your MBR is located on `/dev/sda`, but it may vary,
-but in most cases, MBR is located on the *hard drive*, but not on *a partiton*.
+but in most cases, MBR is located on the *hard drive*, but not on *a partition*.
 
 ```
 # grub-install --target=i386-pc /dev/sda
