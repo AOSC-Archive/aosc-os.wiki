@@ -16,53 +16,54 @@ successful installation - please do not skip any steps!
 Documentation Map
 -----------------
 
-- Choosing a Tarball
-  - Bootable
-  - Non-bootable
-- Getting Lubuntu Live
-- Booting Lubuntu Live
-- Configuring Partitions
-- Un-tar!
-- Initial Configuration
-  - Update, Your, System!
-  - Initialization RAM Disk
-  - /etc/fstab Generation
-- Bootloader Configuration
-- User Configuration
-  - Renaming Mr. aosc
-  - Resetting Password
-  - Enabling Root
-- Extra Notes
-  - Uniprocessor or SMP?
-  - ATI Systems
-  - Wild Colors with OpenGL
+- [Choosing a Tarball](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#choosing-a-tarball)
+  - [Bootable](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#bootable)
+  - [Non-bootable](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#non-bootable)
+- [Getting Lubuntu Live](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#getting-lubuntu-live)
+- [Booting Lubuntu Live](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#booting-lubuntu-live)
+  - [Booting from USB Flash Disk](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#booting-from-usb-flash-disk)
+  - [Booting from CD/DVD](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#booting-from-cddvd)
+- [Configuring Partitions](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#configuring-partitions)
+- [Un-tar!](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#un-tar)
+- [Initial Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#initial-configuration)
+  - [Update, Your, System!](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#update-your-system)
+  - [Initialization RAM Disk](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#initialization-ram-disk)
+  - [/etc/fstab Generation](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#etcfstab-generation)
+- [Bootloader Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#bootloader-configuration)
+- [User Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#user-configuration)
+  - [Renaming Mr. aosc](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#renaming-mr-aosc)
+  - [Resetting Password](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#resetting-password)
+  - [Enabling Root](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#enabling-root)
+- [Extra Notes](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#extra-notes)
+  - [Uniprocessor or SMP?](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#uniprocessor-or-smp)
+  - [ATI Systems](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#ati-systems)
+  - [Wild Colors with OpenGL](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#wild-colors-with-opengl)
 
-  Choosing a Tarball
-  ------------------
+Choosing a Tarball
+------------------
 
-  All PowerPC 32/64-bit tarballs are generic (universal for all supported
-  devices), the only thing you would have to do here is choosing your favourite
-  one - appropriate for your taste and your use case.
+All PowerPC 32/64-bit tarballs are generic (universal for all supported
+devices), the only thing you would have to do here is choosing your favourite
+one - appropriate for your taste and your use case.
 
-  Another consideration is whether your device is capable for a specific variant,
-  please look at the PowerPC system requirements page for more information.
+Another consideration is whether your device is capable for a specific variant,
+please look at the PowerPC system requirements page for more information.
 
-  ### Bootable
+### Bootable
 
-  - Base
-  - MATE
-  - XFCE
-  - LXDE
-  - i3 Window Manager
+- Base
+- MATE
+- XFCE
+- LXDE
+- i3 Window Manager
 
-  ### Non-bootable
+### Non-bootable
+- Container
+- BuildKit
 
-  - Container
-  - BuildKit
-
-  We are not going to discuss the deployment of Container and BuildKit in this
-  guide, please check for the guide in
-  [AOSC Cadet Training](https://github.com/AOSC-Dev/aosc-os-abbs/wiki).
+We are not going to discuss the deployment of Container and BuildKit in this
+guide, please check for the guide in
+[AOSC Cadet Training](https://github.com/AOSC-Dev/aosc-os-abbs/wiki).
 
 Getting Lubuntu Live
 --------------------
@@ -93,8 +94,7 @@ You may either boot Lubuntu from a USB flash disk, or from a CD/DVD disc - use
 the latter only if you can't boot from USB, or if you are using a USB 1.1-based
 G3 system (burning ISOs should be very easy, not really worth covering here).
 
-Booting from USB Flash Disk
----------------------------
+### Booting from USB Flash Disk
 
 To boot from a USB flash disk, you will need to enter Open Firmware command line
 when booting up your Macintosh. Enter the Open Firmware command line with the
@@ -117,8 +117,15 @@ You should be greeted with a boot menu:
 - If you are using G3/G4, please enter `linux32` and press Enter.
 - If you are using G5, please enter `linux64` and press Enter.
 
-Configuring Partitions
-----------------------
+### Booting from CD/DVD
+
+Hold `c` while powering on your PowerPC Macintosh to boot from CD/DVD, 
+you should be greeted with a boot menu:
+
+- If you are using G3/G4, please enter `linux32` and press Enter.
+- If you are using G5, please enter `linux64` and press Enter.
+
+### Configuring Partitions
 
 PowerPC Macintoshs uses the so-called [Apple Partition Map], which could sound
 very abstract to many x86/x86_64 system users. Special tools are also needed to
