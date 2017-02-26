@@ -74,7 +74,7 @@ with higher frequency.
 
 ### LXDE
 
-LXDE is lighter (yet) than XFCE, also fully modular, and based on GTK+ 2,
+LXDE is lighter (yet) than XFCE, also fully modular, and based on GTK+ 3,
 performance shouldn't be an issue on most PowerPC systems, recommended for
 energy saving and higher-workload configurations.
 

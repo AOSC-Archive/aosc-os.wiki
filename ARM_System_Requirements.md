@@ -82,7 +82,7 @@ GTK+ 2, therefore not exactly taxing on GPU.
 
 ### LXDE
 
-LXDE is lighter (yet) than XFCE, also fully modular, and based on GTK+ 2,
+LXDE is lighter (yet) than XFCE, also fully modular, and based on GTK+ 3,
 performance shouldn't be an issue on most ARM devices/systems, recommended for
 energy saving and higher-workload configurations.
 
