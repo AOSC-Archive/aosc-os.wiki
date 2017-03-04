@@ -6,7 +6,7 @@ Moreover, development, and container variants not intended for installation are 
 
 ## ISA Restrictions
 
-MIPS processors has various kinds of [ISA](https://en.wikipedia.org/wiki/Instruction_set). AOSC OS on MIPS32/64 builds upon one kind of ISA, and thus any processor without supports of the ISA will not be able to run AOSC OS.
+MIPS processors have various kinds of [ISA](https://en.wikipedia.org/wiki/Instruction_set). AOSC OS on MIPS32/64 builds upon one kind of ISA, and thus any processor without supports of the ISA will not be able to run AOSC OS.
 
 ### AOSC MIPS32
 
