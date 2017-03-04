@@ -78,6 +78,8 @@ dumped to your USB flash drive - and our guide will assume that you are using
 GParted Live. **Be sure that you downloaded the amd64 version, or else you won't
 be able to enter AOSC OS chroot environment!**
 
+**Note: You may not be able to connect to network when using VMware.**
+
 ```
 # dd if=nameofimage.iso of=/dev/sdX bs=4M
 ```
