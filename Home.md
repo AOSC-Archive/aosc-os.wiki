@@ -17,7 +17,7 @@ types of machine from below for installation guide:
 - [AMD64/x86_64 Systems](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation)
 - [ARMv7/AArch64 Devices](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_Installation)
 - [PowerPC 32/64-bit Macintosh](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation)
-- MIPS32/64 Systems (TODO, specifications incomplete)
+- [MIPS32/64 Systems](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation) (WIP, specifications incomplete)
 
 For Your Information
 --------------------
@@ -31,7 +31,7 @@ may be useful with identifying AOSC OS installation media (and their types).
   - [AMD64/x86_64](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_System_Requirements)
   - [ARMv7/AArch64](https://github.com/AOSC-Dev/aosc-os/wiki/ARM_System_Requirements)
   - [PowerPC 32/64-bit](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_System_Requirements)
-  - MIPS32/64 (TODO, specifications incomplete)
+  - [MIPS32/64](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_System_Requirements) (WIP, specifications incomplete)
 
 System Configuration
 --------------------
