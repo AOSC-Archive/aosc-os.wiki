@@ -166,6 +166,7 @@ title AOSC OS
 Where,
 
 - `(wdM,N)` is the partition containing AOSC OS;
+- `x.x` is the version of current Linux Kernel;
 - `/dev/sdX` is the device file for the partition.
 
 You can also use UUID instead of `/dev/sdX`.
