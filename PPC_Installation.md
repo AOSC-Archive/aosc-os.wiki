@@ -31,10 +31,13 @@ Documentation Map
   - [Initialization RAM Disk](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#initialization-ram-disk)
   - [/etc/fstab Generation](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#etcfstab-generation)
 - [Bootloader Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#bootloader-configuration)
-- [User Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#user-configuration)
+- [User, and Post-installation Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#user-and-post-installation-configuration)
   - [Renaming Mr. aosc](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#renaming-mr-aosc)
   - [Resetting Password](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#resetting-password)
   - [Enabling Root](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#enabling-root)
+  - [Setting System Timezone](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#setting-system-timezone)
+  - [Setting System Language](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#setting-system-language)
+  - [Setting System Hostname](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#setting-system-hostname)
 - [Extra Notes](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#extra-notes)
   - [Uniprocessor or SMP?](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#uniprocessor-or-smp)
   - [ATI Systems](https://github.com/AOSC-Dev/aosc-os/wiki/PPC_Installation#ati-systems)
@@ -122,7 +125,7 @@ You should be greeted with a boot menu:
 
 ### Booting from CD/DVD
 
-Hold `c` while powering on your PowerPC Macintosh to boot from CD/DVD, 
+Hold `c` while powering on your PowerPC Macintosh to boot from CD/DVD,
 you should be greeted with a boot menu:
 
 - If you are using G3/G4, please enter `linux32` and press Enter.
@@ -132,7 +135,7 @@ you should be greeted with a boot menu:
 
 PowerPC Macintoshs uses the so-called
 [Apple Partition Map](https://en.wikipedia.org/wiki/Apple_Partition_Map),
-which could sound very abstract to many x86/x86_64 system users.
+which could sound very abstract to many x86/PPC system users.
 Special tools are also needed to properly partition a hard drive for
 installation. In a nutshell:
 
@@ -282,8 +285,8 @@ changes to the Yaboot configurations. If not, mount the "Bootstrap" partition:
 
 And edit `/etc/yaboot.conf` according to the comments provided.
 
-User Configuration
-------------------
+User, and Post-installation Configuration
+-----------------------------------------
 
 AOSC OS tarball releases comes with a default `aosc` user, and the `root` user
 disabled. We recommend that you change the name and password of the default
@@ -324,6 +327,41 @@ password for `root`:
 ```
 
 *Decent Linux users need not the root user.*
+
+### Setting System Timezone
+
+Timezone info are stored in `/usr/share/zoneinfo/<region>/<city>`.
+
+```
+# ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
+```
+
+### Setting System Language
+
+AOSC OS enables all languages with UTF-8 encoding by default. In rare cases
+where you (really) want to disable some languages or enable non UTF-8 encodings,
+edit `/etc/locale.gen` as needed and execute `locale-gen` as root (which might
+take a long time).
+
+To set default language for all users, edit `/etc/locale.conf`. For example:
+
+```
+LANG=zh_CN.UTF-8
+```
+
+Or via the `localectl` command:
+
+```
+localectl set-locale "LANG=zh_CN.UTF-8"
+```
+
+### Setting System Hostname
+
+To set a hostname for the system:
+
+```
+hostnamectl set-hostname yourhostname
+```
 
 Extra Notes
 -----------

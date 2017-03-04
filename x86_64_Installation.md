@@ -26,10 +26,13 @@ Documentation Map
 - [Bootloader Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#bootloader-configuration)
   - [EFI Systems](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#efi-systems)
   - [BIOS Systems](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#bios-systems)
-- [User Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#user-configuration)
+- [User, and Post-installation Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#user-and-post-installation-configuration)
   - [Renaming Mr. aosc](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#renaming-mr-aosc)
   - [Resetting Password](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#resetting-password)
   - [Enabling Root](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#enabling-root)
+  - [Setting System Timezone](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#setting-system-timezone)
+  - [Setting System Language](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#setting-system-language)
+  - [Setting System Hostname](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Installation#setting-system-hostname)
 
 Choosing a Tarball
 ------------------
@@ -241,8 +244,8 @@ but in most cases, MBR is located on the *hard drive*, but not on *a partition*.
 # grub-mkconfig -o /boot/grub/grub.cfg
 ```
 
-User Configuration
-------------------
+User, and Post-installation Configuration
+-----------------------------------------
 
 AOSC OS tarball releases comes with a default `aosc` user, and the `root` user
 disabled. We recommend that you change the name and password of the default
@@ -284,22 +287,37 @@ password for `root`:
 
 *Decent Linux users need not the root user.*
 
-### Setting system time zone
+### Setting System Timezone
 
-Time zone info are stored in `/usr/share/zoneinfo/<region>/<city>`.
+Timezone info are stored in `/usr/share/zoneinfo/<region>/<city>`.
 
 ```
 # ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
 ```
 
-### System language
+### Setting System Language
 
-AOSC OS enables all languages with UTF-8 encoding by default. In rare cases where you (really) want to disable some languages or enable non UTF-8 encodings, edit `/etc/locale.gen` as needed and execute `locale-gen` as root (which might take a long time).
+AOSC OS enables all languages with UTF-8 encoding by default. In rare cases
+where you (really) want to disable some languages or enable non UTF-8 encodings,
+edit `/etc/locale.gen` as needed and execute `locale-gen` as root (which might
+take a long time).
 
 To set default language for all users, edit `/etc/locale.conf`. For example:
 
 ```
-/etc/locale.conf
-===================================
 LANG=zh_CN.UTF-8
+```
+
+Or via the `localectl` command:
+
+```
+localectl set-locale "LANG=zh_CN.UTF-8"
+```
+
+### Setting System Hostname
+
+To set a hostname for the system:
+
+```
+hostnamectl set-hostname yourhostname
 ```

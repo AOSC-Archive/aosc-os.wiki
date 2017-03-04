@@ -21,7 +21,13 @@ Please note that AOSC OS on MIPS has ISA level restricted, and you may not run A
 - [Bootloader Configuration](#bootloader-configuration)
   - [Using PMON](#using-pmon)
   - [Using GRUB](#using-grub)
-- [User Configuration](#user-configuration)
+- [User, and Post-installation Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#user-and-post-installation-configuration)
+  - [Renaming Mr. aosc](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#renaming-mr-aosc)
+  - [Resetting Password](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#resetting-password)
+  - [Enabling Root](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#enabling-root)
+  - [Setting System Timezone](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#setting-system-timezone)
+  - [Setting System Language](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#setting-system-language)
+  - [Setting System Hostname](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#setting-system-hostname)
 
 ## Choosing a Tarball
 
@@ -136,11 +142,11 @@ As described above, PMON utilizes MBR as partition table. It is relatively easy 
 
 ## Un-tar!
 
-Please refer to [x86_64 Installation Guide: Un-tar!](x86_64_Installation#un-tar) since the steps are the same.
+Please refer to [MIPS Installation Guide: Un-tar!](MIPS_Installation#un-tar) since the steps are the same.
 
 ## Initial Configuration
 
-Please refer to [x86_64 Installation Guide: Initial Configuration](x86_64_Installation#initial-configuration) since the steps are the same.
+Please refer to [MIPS Installation Guide: Initial Configuration](MIPS_Installation#initial-configuration) since the steps are the same.
 
 ## Bootloader Configuration
 
@@ -175,6 +181,79 @@ You can also use UUID instead of `/dev/sdX`.
 
 GRUB is supported on Loongson platforms. This chapter is unfinished.
 
-## User Configuration
+## User, and Post-installation Configuration
 
-Please refer to [x86_64 Installation Guide: User Configuration](x86_64_Installation#user-configuration) since the steps are the same.
+AOSC OS tarball releases comes with a default `aosc` user, and the `root` user
+disabled. We recommend that you change the name and password of the default
+user before you reboot into AOSC OS - while leaving the password empty for the
+`root` user - you can always use `sudo` for your superuser needs.
+
+The default password for `aosc` is `anthon`.
+
+**All commands below are run from within chroot.**
+
+### Renaming Mr. aosc
+
+To rename the `aosc` account:
+
+```
+# usermod -d /home/username -l username -m aosc
+```
+
+Where `username` is the new name you would want to have for `aosc`.
+
+### Resetting Password
+
+To reset the password for your renamed `aosc` user:
+
+```
+# passwd username
+```
+
+Where `username` is your new user name.
+
+### Enabling Root
+
+Although strongly discouraged, you can enable the `root` user by setting a
+password for `root`:
+
+```
+# passwd root
+```
+
+*Decent Linux users need not the root user.*
+
+### Setting System Timezone
+
+Timezone info are stored in `/usr/share/zoneinfo/<region>/<city>`.
+
+```
+# ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
+```
+
+### Setting System Language
+
+AOSC OS enables all languages with UTF-8 encoding by default. In rare cases
+where you (really) want to disable some languages or enable non UTF-8 encodings,
+edit `/etc/locale.gen` as needed and execute `locale-gen` as root (which might
+take a long time).
+
+To set default language for all users, edit `/etc/locale.conf`. For example:
+
+```
+LANG=zh_CN.UTF-8
+```
+
+Or via the `localectl` command:
+
+```
+localectl set-locale "LANG=zh_CN.UTF-8"
+```
+
+### Setting System Hostname
+
+To set a hostname for the system:
+
+```
+hostnamectl set-hostname yourhostname
+```
