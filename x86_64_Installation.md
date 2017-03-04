@@ -283,3 +283,23 @@ password for `root`:
 ```
 
 *Decent Linux users need not the root user.*
+
+### Setting system time zone
+
+Time zone info are stored in `/usr/share/zoneinfo/<region>/<city>`.
+
+```
+# ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
+```
+
+### System language
+
+AOSC OS enables all languages with UTF-8 encoding by default. In rare cases where you (really) want to disable some languages or enable non UTF-8 encodings, edit `/etc/locale.gen` as needed and execute `locale-gen` as root (which might take a long time).
+
+To set default language for all users, edit `/etc/locale.conf`. For example:
+
+```
+/etc/locale.conf
+===================================
+LANG=zh_CN.UTF-8
+```
