@@ -12,10 +12,15 @@ Please note that AOSC OS on MIPS has ISA level restricted, and you may not run A
   - [Bootable](#bootable)
   - [Non-bootable](#non-bootable)
 - [Preparing an Installation Environment](#preparing-an-installation-environment)
+  - [If You Are Using Loongson-based Computers...](#if-you-are-using-loongson-based-computers)
+    - [Booting from USB Flash Disk](#booting-from-usb-flash-disk)
+    - [Booting from CD/DVD](#booting-from-cd-dvd)
 - [Preparing Partitions](#preparing-partitions)
 - [Un-tar!](#un-tar)
 - [Initial Configuration](#initial-configuration)
 - [Bootloader Configuration](#bootloader-configuration)
+  - [Using PMON](#using-pmon)
+  - [Using GRUB](#using-grub)
 - [User Configuration](#user-configuration)
 
 ## Choosing a Tarball
