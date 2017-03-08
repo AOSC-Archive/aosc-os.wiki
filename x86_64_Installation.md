@@ -8,6 +8,7 @@ configurations and virtualized environments, here below are some extra notes:
 - [Notes for KVM](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_KVM)
 - [Notes for Bay Trail/Cherry Trail](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_Bay_Trail_Cherry_Trail)
 - [Notes for software RAID](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_Software_RAID)
+- [Notes for BCM4360 users](https://github.com/AOSC-Dev/aosc-os/wiki/x86_64_Notes_for_BCM4360)
 
 Documentation Map
 -----------------
