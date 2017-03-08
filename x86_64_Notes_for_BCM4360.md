@@ -76,7 +76,7 @@ Edit `/etc/acbs/forest.conf`, append the following lines:
 location = /path/to/cth451-tree
 ```
 
-Then execute `acbs-build -t btta broadcom-wl`, expect an error on fail to load module. Exit buildkit, you will find built driver in `/path/to/buildkit/os-amd64/os3-dpkg/b/`, use `dpkg -i //path/to/buildkit/os-amd64/os3-dpkg/b/*.deb` in _actual system_ as root.
+Then execute `acbs-build -t btta broadcom-wl`, expect an error on fail to load module. Exit buildkit, you will find built driver in `/path/to/buildkit/os-amd64/os3-dpkg/b/`, use `dpkg -i /path/to/buildkit/os-amd64/os3-dpkg/b/*.deb` in _actual system_ as root.
 
 Reboot your computer, wireless card should be working now.
 
@@ -92,4 +92,4 @@ Check if you installed the dependency packages you [downloaded](#Dependency-pack
 
 #### Other problems?
 
-Please feel free to reach us at channel #aosc on freenode or make an issue under [cth451's abbs tree](https://github.com/cthbleachbit/back-to-the-abbs) about broadcom drivers.
+It is a convoluted wiki page, as is convoluted as the broadcom driver itself. Please feel free to reach us at channel #aosc on freenode or make an issue under [cth451's abbs tree](https://github.com/cthbleachbit/back-to-the-abbs) about broadcom drivers.
