@@ -209,8 +209,25 @@ Initial Configuration
 ---------------------
 
 Here below are some extra steps before you configure your bootloader - strongly
-recommended to avoid potential issues later. **Commands in all sections
-below are executed from chroot.**
+recommended to avoid potential issues later.
+
+### /etc/fstab Generation
+
+If you have chosen to use multi-partition layout for your AOSC OS installation,
+you will need to configure your `/etc/fstab` file, one fast way to achieve this
+is by installing the `genfstab` package:
+
+```
+# chroot /mnt apt install genfstab
+```
+
+And generate a `/etc/fstab` file:
+
+```
+# /mnt/usr/bin/genfstab -U -p /mnt >> /mnt/etc/fstab
+```
+
+**Commands in all sections below are executed from chroot.**
 
 But first of all, enter AOSC OS chroot environment:
 
@@ -246,22 +263,6 @@ Use the following command to create initialization RAM disk for AOSC OS.
 
 ```
 # sh /var/ab/triggered/dracut
-```
-
-### /etc/fstab Generation
-
-If you have chosen to use multi-partition layout for your AOSC OS installation,
-you will need to configure your `/etc/fstab` file, one fast way to achieve this
-is by installing the `genfstab` package:
-
-```
-# apt install genfstab
-```
-
-And generate a `/etc/fstab` file:
-
-```
-# genfstab -U -p / >> /etc/fstab
 ```
 
 Bootloader Configuration
