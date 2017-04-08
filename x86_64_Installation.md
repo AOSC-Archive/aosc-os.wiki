@@ -168,7 +168,7 @@ is by installing the `genfstab` package:
 And generate a `/etc/fstab` file:
 
 ```
-# genfstab -U -p /mnt >> /mnt/etc/fstab
+# /mnt/usr/bin/genfstab -U -p /mnt >> /mnt/etc/fstab
 ```
 
 **Commands in all sections below are executed from chroot.**
