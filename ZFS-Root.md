@@ -8,7 +8,7 @@ ZFS on Linux is one of the projects under the OpenZFS umbrella, which takes form
 # Known Issues
 - Issues related to`zfs`
   - `TRIM` is not yet supported by the current release of `zfs`. While there are works in progress, no ETA is provided yet. Thus performance degradation overtime on SSDs will be inevitable.
-  - `zfs` does not handle hibernation correctly which will cause the system to hang when resuming from a swap ZFS volume.0x1.
+  - `zfs` does not handle hibernation correctly which will cause the system to hang when resuming from a swap ZFS volume.
 - Issues related to `grub`
   - While `grub` does have support for reading ZFS, not all feature flags are supported, therefore if one intends to put `/boot` on a ZFS volume, special precaution is needed when creating the volume, see [this section on ArchWiki](https://wiki.archlinux.org/index.php/ZFS#GRUB-compatible_pool_creation). Note: AOSC ships the release branch of ZFS, so this should not be a problem.
   - `grub-mkconfig` does not yet properly detect Linux installed on ZFS volumes and generate boot parameters, therefore manual configuration (and update, after a kernel upgrade) of boot loader is required, see [this example on ArchWiki](https://wiki.archlinux.org/index.php/Installing_Arch_Linux_on_ZFS#For_BIOS_motherboards). In this guide, [rEFInd](http://www.rodsbooks.com/refind/) with `EFISTUB` will be used to boot the system.
