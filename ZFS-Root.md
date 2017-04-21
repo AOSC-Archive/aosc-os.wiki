@@ -39,7 +39,7 @@ After successfully installing the required utilities, one needs to partition the
 fdisk /dev/sda
 Command (m for help): t
 Partition number (1-5): 4
-Hex code (type L to list codes): bf00
+Hex code (type L to list codes): 46
 Command (m for help): w
 ```
 
