@@ -211,6 +211,12 @@ Initial Configuration
 Here below are some extra steps before you configure your bootloader - strongly
 recommended to avoid potential issues later.
 
+### Bind mount system/pseudo directories
+
+```
+# for i in dev proc sys; do mount --rbind /$i /mnt/$i; done
+```
+
 ### /etc/fstab Generation
 
 If you have chosen to use multi-partition layout for your AOSC OS installation,
@@ -232,7 +238,6 @@ And generate a `/etc/fstab` file:
 But first of all, enter AOSC OS chroot environment:
 
 ```
-# for i in dev proc sys; do mount --rbind /$i /mnt/$i; done
 # chroot /mnt /bin/bash
 ```
 
