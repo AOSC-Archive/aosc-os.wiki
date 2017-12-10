@@ -1,4 +1,4 @@
-# MIPS32/64 System Requirements
+# MIPS System Requirements
 
 This page provides some general information and suggestions, in hope that it may aid in your choice from various AOSC OS variants provided for MIPS32/64 systems. Only processor, memory, display, GPU, and storage requirements are provided below.
 
@@ -8,12 +8,12 @@ Moreover, development, and container variants not intended for installation are 
 
 MIPS processors have various kinds of [ISA](https://en.wikipedia.org/wiki/Instruction_set). AOSC OS on MIPS32/64 builds upon one kind of ISA, and thus any processor without supports of the ISA will not be able to run AOSC OS.
 
-### AOSC MIPS32
+### AOSC MIPS
 
-The MIPS32 version of AOSC OS uses:
+The MIPS version of AOSC OS uses:
 
-- **O32** ABI;
-- **MIPS-II** ISA;
+- **N64** ABI;
+- **MIPS-III** ISA;
 - Hardware floating point.
 
 Supported processors:
@@ -38,7 +38,7 @@ Supported processors:
 
 - Processor: Any processor supported;
 - Memory:
-  - For **MIPS32**: 256MB, 512MB recommended;
+  - For **MIPS**: 256MB, 512MB recommended;
   - For **MIPS64**: 512MB, 2GB recommended;
 - Storage: 2GB, 4GB or more recommended;
 - Display: Not necessary (SSH, Serial);
