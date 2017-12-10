@@ -37,7 +37,7 @@ So far AOSC OS tarballs on MIPS32/64 have only non-bootable versions since we ha
 
 AOSC OS provides no bootable images so far.
 
-**Note**: Linux Kernel on MIPS platforms are _not generic_, because Linux Kernel on MIPS is mostly designed to support **one** specific platform every build (as described above). Although Linux Kernel on MIPS also supports Device Tree, not all platforms support it, e.g. Loongson platforms, whose support will be disabled if not selecting its specific configuration. Hence, **in the future** we may only provide bootable iamges for only one selected platform.
+**Note**: Linux Kernel on MIPS platforms are _not generic_, because Linux Kernel on MIPS is mostly designed to support **one** specific platform every build (as described above). Although Linux Kernel on MIPS also supports Device Tree, not all platforms support it, e.g. Loongson platforms, whose support will be disabled if not selecting its specific configuration. Hence, **in the future** we may only provide bootable images for only one selected platform.
 
 ### Non-bootable
 
