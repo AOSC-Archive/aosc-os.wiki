@@ -46,11 +46,11 @@ Note: Requires MIPS64r2 ISA or higher, optimized for Loongson 3A.
 
 ### mipsel
 
-For systems with 32-bit little endian MIPS processors, O32 ABI.
+For systems with 64-bit little endian MIPS processors, N32 ABI.
 
 Triplet: `mipsel-aosc-linux-gnu`
 
-Note: Requires MIPS-II ISA or higher.
+Note: Requires MIPS-III ISA or higher，optimized for Loongson 2F.
 
 ### powerpc
 
