@@ -22,8 +22,8 @@ Please note that AOSC OS on MIPS has ISA level restricted, and you may not run A
   - [Using PMON](#using-pmon)
   - [Using GRUB](#using-grub)
 - [User, and Post-installation Configuration](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#user-and-post-installation-configuration)
-  - [Renaming Mr. aosc](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#renaming-mr-aosc)
-  - [Resetting Password](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#resetting-password)
+  - [Add a User](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#add-a-user)
+  - [Setting the Password](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#setting-the-password)
   - [Enabling Root](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#enabling-root)
   - [Setting System Timezone](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#setting-system-timezone)
   - [Setting System Language](https://github.com/AOSC-Dev/aosc-os/wiki/MIPS_Installation#setting-system-language)
@@ -183,34 +183,23 @@ GRUB is supported on Loongson platforms. This chapter is unfinished.
 
 ## User, and Post-installation Configuration
 
-AOSC OS tarball releases comes with a default `aosc` user, and the `root` user
-disabled. We recommend that you change the name and password of the default
-user before you reboot into AOSC OS - while leaving the password empty for the
-`root` user - you can always use `sudo` for your superuser needs.
+The tarballs doesn't come with a default user and `root` user is disabled, you would have to create your own account before you reboot into AOSC OS - while leaving the password empty for the `root` user - you can always use sudo for your superuser needs.
 
-The default password for `aosc` is `anthon`.
+### Add a user
 
-**All commands below are run from within chroot.**
-
-### Renaming Mr. aosc
-
-To rename the `aosc` account:
+To add a new user `aosc`, use the `useradd` command: 
 
 ```
-# usermod -d /home/username -l username -m aosc
+# useradd -m -G wheel -s /bin/bash aosc
 ```
 
-Where `username` is the new name you would want to have for `aosc`.
+### Setting the password
 
-### Resetting Password
-
-To reset the password for your renamed `aosc` user:
+Although it is not required to protect the newly created user `aosc` with a password, it is highly recommend to do so: 
 
 ```
-# passwd username
+# passwd aosc
 ```
-
-Where `username` is your new user name.
 
 ### Enabling Root
 
