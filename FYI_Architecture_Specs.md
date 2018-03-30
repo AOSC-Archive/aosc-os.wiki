@@ -80,9 +80,3 @@ Hypothesized Architectures
 For systems with 32-bit RISC-V processors, `i` variant(?).
 
 Triplet: `riscv32-unknown-elf`
-
-### rv64g
-
-For systems with 64-bit RISC-V processors, `g` variant(?).
-
-Triplet: `riscv64-unknown-elf`
