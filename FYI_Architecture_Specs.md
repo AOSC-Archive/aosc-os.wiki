@@ -66,6 +66,12 @@ Triplet: `powerpc64-aosc-linux-gnu`
 
 Note: Requires AltiVec support.
 
+### riscv64
+
+For systems with 64-bit RISC-V RV64GC processors capable of running Linux.
+
+Triplet: `riscv64-aosc-linux-gnu`
+
 Hypothesized Architectures
 --------------------------
 
