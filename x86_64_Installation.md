@@ -1,1 +1,0 @@
-Migrated to https://wiki.aosc.io/users/installation/amd64.
